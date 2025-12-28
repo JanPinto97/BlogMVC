@@ -1,0 +1,25 @@
+# Composer
+/vendor/
+
+# Environment
+.env
+.env.*
+
+# Database config real
+config/database.php
+
+# Uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Storage
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
